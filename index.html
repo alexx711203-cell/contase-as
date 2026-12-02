@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberseguridad y Generador de Contraseñas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación fija -->
+    <nav class="navbar">
+        <div class="nav-brand">CiberSeguridad Web</div>
+        <ul class="nav-links">
+            <li><a href="#portada">Portada</a></li>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#galeria">Multimedia</a></li>
+            <li><a href="#generador">Generador BD</a></li>
+            <li><a href="#conclusion">Conclusión</a></li>
+            <li><a href="#evidencias">Evidencias</a></li>
+        </ul>
+    </nav>
+
+    <!-- 3.a. PORTADA -->
+    <header id="portada" class="hero-portada">
+        <div class="portada-card">
+            <span class="badge">MATERIA: APLICACIONES WEB</span>
+            <h1>Seguridad Informática y Generación Criptográfica de Contraseñas</h1>
+            <p class="subtitulo">Desarrollo de Aplicación Web Full-Stack con HTML, CSS, JavaScript, PHP y MySQL (XAMPP)</p>
+            <div class="datos-alumno">
+                <p><strong>Alumno:</strong> Martinez Hernandez Carlos Alexis</p>
+                <p><strong>Grupo / Grado:</strong> 5PAV</p>
+                <p><strong>Docente:</strong> Concepcion de la Luz Mendoza Mendoza</p>
+                <p><strong>Fecha:</strong> Diciembre 2026</p>
+            </div>
+            <a href="#generador" class="btn-primary">Ir al Generador de Contraseñas</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- 3.b. INTRODUCCIÓN -->
+        <section id="introduccion" class="card-section">
+            <h2>1. Introducción</h2>
+            <p>En la era digital actual, la protección de la identidad y los datos personales depende en gran medida de la calidad de nuestras credenciales de acceso. Gran parte de las brechas de seguridad ocurren debido a contraseñas débiles, reutilizadas o predecibles. El propósito de este proyecto es educar sobre buenas prácticas de ciberseguridad y ofrecer una herramienta capaz de generar claves aleatorias de alta entropía almacenadas en una base de datos relacional.</p>
+        </section>
+
+        <!-- 3.c. DESCRIPCIÓN DEL TEMA (HISTORIA) Y TABLA -->
+        <section id="historia" class="card-section">
+            <h2>2. Historia y Evolución de las Contraseñas</h2>
+            <p>El concepto de contraseña computacional nació en <strong>1961 en el MIT</strong> (Instituto Tecnológico de Massachusetts), cuando el profesor Fernando Corbató implementó el sistema CTSS (Compatible Time-Sharing System) para que varios investigadores compartieran una misma computadora sin acceder a los archivos de los demás.</p>
+            <p>En los años 70, Robert Morris introdujo el cifrado mediante funciones <em>hash</em> en Unix para evitar guardar claves en texto plano. Hoy en día, el aumento en la capacidad de cómputo de las tarjetas gráficas (GPU) permite probar miles de millones de combinaciones por segundo mediante ataques de fuerza bruta.</p>
+
+            <!-- 3.d. TABLA COMPARATIVA -->
+            <h3>Tabla Comparativa: Tiempo estimado de descifrado por Fuerza Bruta</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Longitud</th>
+                            <th>Solo Números</th>
+                            <th>Solo Minúsculas</th>
+                            <th>Mayúsculas y Minúsculas</th>
+                            <th>Mixta (Letras + Números + Símbolos)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>8 caracteres</td>
+                            <td>Instantáneo</td>
+                            <td>Instantáneo</td>
+                            <td>22 minutos</td>
+                            <td>8 horas</td>
+                        </tr>
+                        <tr>
+                            <td>12 caracteres</td>
+                            <td>2 segundos</td>
+                            <td>3 semanas</td>
+                            <td>300 años</td>
+                            <td>34,000 años</td>
+                        </tr>
+                        <tr>
+                            <td>16 caracteres</td>
+                            <td>1 mes</td>
+                            <td>1 millón de años</td>
+                            <td>100 billones de años</td>
+                            <td>Trillones de años</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3.d y 3.e. CARRUSEL DE IMÁGENES E INSERTAR UN VIDEO -->
+        <section id="galeria" class="card-section">
+            <h2>3. Galería Visual y Video Explicativo</h2>
+
+            <!-- Carrusel de imágenes -->
+            <div class="carousel">
+                <div class="carousel-track" id="carousel-track">
+                    <div class="carousel-slide">
+                        <img src="c2.png" alt="Código y Criptografía">
+                        <div class="slide-caption">Criptografía moderna y generación de entropía</div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="c4.png" alt="Protección de datos">
+                        <div class="slide-caption">Protección contra ataques de fuerza bruta</div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="c6.png" alt="Seguridad en redes">
+                        <div class="slide-caption">Almacenamiento seguro en bases de datos</div>
+                    </div>
+                </div>
+                <button type="button" class="carousel-btn prev" id="prev-slide" aria-label="Imagen anterior">&#10094;</button>
+                <button type="button" class="carousel-btn next" id="next-slide" aria-label="Imagen siguiente">&#10095;</button>
+            </div>
+
+            <!-- Insertar un video -->
+            <h3>Video: ¿Cómo funcionan las contraseñas seguras?</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/3NjQ9b3pgIg" title="Video sobre contraseñas seguras" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- 4. APLICACIÓN WEB CON CONEXIÓN A BASE DE DATOS XAMPP -->
+        <section id="generador" class="card-section generator-box">
+            <h2>4. Generador de Contraseñas Conectado a MySQL (XAMPP)</h2>
+
+            <div class="password-display">
+                <input type="text" id="password-output" readonly aria-label="Contraseña generada">
+                <button type="button" id="copy-btn">Copiar</button>
+                <button type="button" id="regenerate-btn">Regenerar</button>
+            </div>
+
+            <div class="strength-section">
+                <div class="strength-header">
+                    <span>Nivel de seguridad:</span>
+                    <span id="strength-text">Fuerte</span>
+                </div>
+                <div class="strength-bar-bg">
+                    <div id="strength-bar" class="strength-bar"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="slider-group">
+                    <label for="length-slider">Longitud: <strong id="length-value">16</strong> caracteres</label>
+                    <input type="range" id="length-slider" min="8" max="32" value="16">
+                </div>
+
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" id="include-lowercase" checked> Minúsculas (a-z)</label>
+                    <label><input type="checkbox" id="include-uppercase" checked> Mayúsculas (A-Z)</label>
+                    <label><input type="checkbox" id="include-numbers" checked> Números (0-9)</label>
+                    <label><input type="checkbox" id="include-symbols" checked> Símbolos (!@#$)</label>
+                </div>
+
+                <div class="save-form">
+                    <input type="text" id="password-label" placeholder="Etiqueta (ej. Correo Gmail, Netflix, Banco...)">
+                    <button type="button" id="save-db-btn" class="btn-primary">Guardar en Base de Datos</button>
+                </div>
+            </div>
+
+            <p id="db-status" class="db-status" role="status"></p>
+
+            <!-- Tabla de registros desde MySQL -->
+            <h3>Historial Guardado en Base de Datos (<code>registro_contrasenas</code>)</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Etiqueta / Sitio</th>
+                            <th>Contraseña</th>
+                            <th>Longitud</th>
+                            <th>Fortaleza</th>
+                            <th>Fecha</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="db-records-body">
+                        <!-- Se llena desde MySQL vía PHP -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3.f. CONCLUSIÓN -->
+        <section id="conclusion" class="card-section">
+            <h2>5. Conclusión</h2>
+            <p>La integración de tecnologías frontend (HTML5, CSS3, JavaScript) junto con un entorno servidor local (XAMPP, PHP y MySQL) permite construir herramientas funcionales que resuelven problemas reales de seguridad informática. El uso de la API criptográfica del navegador garantiza aleatoriedad auténtica, mientras que la persistencia en base de datos facilita una administración ordenada y escalable de los registros.</p>
+        </section>
+
+     <!-- 3.g. EVIDENCIAS DE CREACIÓN -->
+        <section id="evidencias" class="card-section">
+            <h2>6. Evidencias de Creación del Proyecto</h2>
+            <p>Haz clic en cualquier captura para verla en tamaño completo:</p>
+            <div class="evidencias-grid">
+                <div class="evidencia-card">
+                    <div class="evidencia-media">
+                        <img src="c3.png" class="evidencia-img evidencia-trigger" alt="Captura 1: Código en Visual Studio Code">
+                    </div>
+                    <p>Maquetación estructural en HTML5, estilos en CSS3 y programación lógica en JavaScript y PHP.</p>
+                </div>
+
+                <div class="evidencia-card">
+                    <div class="evidencia-media">
+                        <img src="c5.png" class="evidencia-img evidencia-trigger" alt="Captura 2: Panel de Control XAMPP">
+                    </div>
+                    <p>Activación de los servicios Apache y MySQL para el servidor local.</p>
+                </div>
+
+                <div class="evidencia-card">
+                    <div class="evidencia-media">
+                        <img src="c1.png" class="evidencia-img evidencia-trigger" alt="Captura 3: Tabla en phpMyAdmin">
+                    </div>
+                    <p>Estructura y registros de la tabla <code>registro_contrasenas</code> en la base de datos <code>seguridad_web</code>.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Visor ampliado de evidencias -->
+    <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Vista ampliada de evidencia" hidden>
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Cerrar vista ampliada">&times;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Proyecto Final - Aplicaciones Web | Desarrollado con HTML, CSS, JS, PHP y MySQL</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
